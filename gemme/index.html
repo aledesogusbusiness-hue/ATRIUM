@@ -232,7 +232,7 @@ function arrivato(k,j,piena){sveglia(4);const c=pezzi[k];if(c)c.ok++;if(!piena)r
 let tienila=null;function affina(vecchia,nuova){if(!M.vista(vecchia))return;tienila={id:vecchia,nuova}}
 // ---- finezza: piena da fermi, si adatta mentre ci si muove
 const GRADI=[.62,.68,.76,.87,1];let grado=4,scala=GRADI[grado],lento=0,svelto=0,tprec=0,muove=0,fermo=0;const dpr=()=>Math.min(devicePixelRatio||1,QL[QU].d);
-const lente=(L,A)=>{const fov=(innerWidth<innerHeight?72:58)*Math.PI/180,giu=B.contains('chiusa')||grande.matches?0:$('dock').offsetHeight;return{f:A/2/Math.tan(fov/2),oy:giu/innerHeight*.5}};
+const lente=(L,A)=>{const fov=(innerWidth<innerHeight?(st?92:72):(st?70:58))*Math.PI/180,giu=B.contains('chiusa')||grande.matches?0:$('dock').offsetHeight;return{f:A/2/Math.tan(fov/2),oy:giu/innerHeight*.5}};
 // inquadratura diversa per casa da fuori e pianta
 const vista_=(k=orb.sc)=>k!=='fuori'&&CFG[k]||CFG;
 const centro=(k=orb.sc)=>k!=='fuori'&&CFG[k]&&CFG[k].c||CEN;function occhioOrb(){const c=Math.cos(orb.el),s=Math.sin(orb.el),r=orb.r*(innerWidth<innerHeight?vista_().stretto||1.42:1);return{p:[orb.c[0]+r*Math.sin(orb.a)*c,orb.c[1]+r*s,orb.c[2]+r*Math.cos(orb.a)*c],yaw:orb.a,pit:-orb.el}}
