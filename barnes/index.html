@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BARNES Sardegna | Tre ville da visitare in 3D</title>
+<meta name="description" content="Villa Karedil, Villa sul Mare e Via delle Gemme: foto, video e visita 3D. Anteprima dimostrativa preparata da ATRIUM.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Tre ville da visitare in 3D">
+<meta property="og:description" content="Foto, video e visita 3D. Anteprima dimostrativa preparata da ATRIUM.">
+<meta property="og:image" content="https://aledesogusbusiness-hue.github.io/ATRIUM/barnes/foto/anteprima.jpg">
+<link rel="icon" href="icona.svg" type="image/svg+xml">
+<link rel="preload" href="font/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Bodoni;src:url(font/bodoni.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Raleway;src:url(font/raleway.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--nero:#1d1d1b;--rosso:#b4002f;--rosso2:#930026;--carta:#f7f3f2;--riga:#dedede;--grigio:#606060;--lato:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{font:400 16.5px/1.65 Raleway,system-ui,sans-serif;font-feature-settings:"lnum" 1;color:var(--nero);background:#fff}
+img,video{display:block;width:100%;height:auto}
+h1,h2,h3{font-family:Bodoni,Didot,"Times New Roman",serif;font-weight:400;line-height:1.05;letter-spacing:-.012em;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--rosso);outline-offset:3px}
+.testa{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--riga);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:0 var(--lato);height:68px}
+.testa img{width:126px;height:auto}
+.testa nav{display:flex;gap:26px;font-size:14px;font-weight:500}
+.testa nav a{text-decoration:none;padding:8px 0;border-bottom:1px solid transparent}
+.testa nav a:hover{border-color:var(--rosso)}
+.testa p{justify-self:end;font-size:13.5px;color:var(--grigio)}
+.eroe{position:relative;min-height:min(84svh,860px);display:flex;align-items:flex-end;color:#fff;background:var(--nero);overflow:hidden}
+.eroe picture,.eroe picture img{position:absolute;inset:0;height:100%;object-fit:cover}
+.eroe picture img{object-position:52% 50%}
+.eroe::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#120f0ee0 0,#120f0e8c 30%,#120f0e00 62%)}
+.eroe>div{position:relative;z-index:1;padding:0 var(--lato) clamp(32px,5vw,60px);max-width:900px}
+.eroe h1{font-size:clamp(50px,9vw,116px)}
+.eroe p{font-size:clamp(16.5px,1.5vw,19px);margin:14px 0 26px;max-width:46ch}
+.tasti{display:flex;flex-wrap:wrap;gap:12px}
+.tasto{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;font:600 15px/1 Raleway,sans-serif;text-decoration:none;border:1px solid var(--rosso);background:var(--rosso);color:#fff;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.tasto:hover{background:var(--rosso2);border-color:var(--rosso2)}
+.tasto.chiaro{background:transparent;border-color:currentColor;color:inherit}
+.tasto.chiaro:hover{background:var(--nero);border-color:var(--nero);color:#fff}
+.eroe .tasto.chiaro{color:#fff}.eroe .tasto.chiaro:hover{background:#fff;color:var(--nero);border-color:#fff}
+.nota{background:var(--carta);padding:22px var(--lato);font-size:15.5px}
+.nota strong{font-weight:600}
+section{padding:clamp(56px,8vw,112px) var(--lato)}
+.casa+.casa{border-top:1px solid var(--riga)}
+.due{display:grid;gap:36px clamp(32px,5vw,80px);align-items:center}
+.casa h2{font-size:clamp(38px,5.6vw,72px)}
+.casa .testo p{margin-top:18px;max-width:52ch}
+.dati{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0 clamp(22px,3vw,44px);margin:28px 0 0;padding:0}
+.dati div{border-top:1px solid var(--nero);padding-top:10px}
+.dati dt{font-size:13.5px;color:var(--grigio);line-height:1.35}
+.dati dd{margin:0;font:400 clamp(25px,3vw,36px)/1.1 Bodoni,serif;white-space:nowrap}
+.dati small{font:500 14px Raleway,sans-serif}
+.casa .tasti{margin-top:30px}
+.film{position:relative;background:var(--nero);aspect-ratio:16/9;overflow:hidden}
+.film video{width:100%;height:100%;object-fit:cover}
+.film button{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(to top,#120f0e80,#120f0e00 50%);color:#fff;cursor:pointer;display:flex;align-items:flex-end;gap:14px;padding:20px;font:600 15px/1.2 Raleway,sans-serif;text-align:left}
+.film button span{align-self:flex-end;padding-bottom:14px}
+.film svg{width:48px;height:48px;flex:none;background:var(--rosso);padding:15px;transition:background .2s}
+.film button:hover svg{background:var(--rosso2)}
+.film.va button{display:none}
+.foto{display:grid;gap:clamp(8px,1vw,14px);grid-template-columns:repeat(2,1fr);margin-top:clamp(36px,5vw,64px)}
+.foto button{padding:0;border:0;background:var(--carta);cursor:zoom-in;overflow:hidden;aspect-ratio:4/3}
+.foto img{height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.foto button:hover img{transform:scale(1.025)}
+.foto .l{grid-column:span 2;aspect-ratio:16/10}
+.foto .a{aspect-ratio:3/4}
+.pianta{background:var(--carta);margin-top:clamp(8px,1vw,14px);padding:clamp(20px,4vw,56px);display:grid;gap:24px;align-items:center}
+.pianta h3{font-size:clamp(28px,3vw,40px)}
+.pianta p{margin-top:10px;max-width:40ch}
+.pianta img{mix-blend-mode:multiply}
+footer{background:var(--nero);color:#fff;padding:clamp(44px,6vw,76px) var(--lato) calc(30px + env(safe-area-inset-bottom,0px))}
+footer .barnes{width:170px;filter:invert(1)}
+footer address{font-style:normal;margin-top:18px;color:#d9d4d2}
+footer .fine{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;margin-top:44px;padding-top:22px;border-top:1px solid #ffffff2b;font-size:13.5px;color:#b9b3b0}
+footer .fine p{max-width:68ch}
+.atrium{display:inline-flex;align-items:center;gap:7px;font:700 12.5px/1 Raleway,sans-serif;letter-spacing:.24em;color:#fff;text-decoration:none}
+.atrium i{width:6px;height:6px;border-radius:50%;background:#e07b57}
+dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#141312;color:#fff}
+dialog img{width:100%;height:100%;object-fit:contain;touch-action:pan-y}
+dialog button{position:absolute;width:52px;height:52px;border:0;background:#141312b8;color:#fff;cursor:pointer;display:grid;place-items:center}
+dialog button svg{width:22px;height:22px}
+dialog .x{top:env(safe-area-inset-top,0px);right:0}dialog .p{left:0;top:calc(50% - 26px)}dialog .s{right:0;top:calc(50% - 26px)}
+@media(min-width:900px){
+ .due{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+ .gira .testo{order:2}.gira.due{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+ .foto{grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(150px,17vw,300px)}
+ .foto button,.foto .l,.foto .a{aspect-ratio:auto;grid-column:span 4;grid-row:span 1}
+ .foto .l{grid-column:span 8;grid-row:span 2}
+ .foto .a{grid-column:span 4;grid-row:span 2}
+ .foto .m{grid-column:span 6;grid-row:span 2}
+ .pianta{grid-template-columns:4fr 8fr}
+}
+@media(max-width:760px){.testa{grid-template-columns:auto 1fr;height:60px}.testa nav{display:none}.testa img{width:112px}.eroe{min-height:82svh}.eroe .tasto{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="testa">
+ <nav aria-label="Ville"><a href="#karedil">Karedil</a><a href="#mare">Villa sul Mare</a><a href="#gemme">Via delle Gemme</a></nav>
+ <img src="barnes.png" width="400" height="80" alt="BARNES">
+ <p>Porto Cervo, Sardegna</p>
+</header>
+<main>
+<div class="eroe">
+ <picture><source media="(max-width:760px)" srcset="foto/k-facciata.webp"><img src="foto/k-facciata.webp" alt="Villa Karedil: facciata in pietra con veranda in legno e giardino" fetchpriority="high"></picture>
+ <div><h1>Villa Karedil</h1><p>Pietra, legno e macchia mediterranea a San Pasquale, con vista sulle isole della Maddalena.</p>
+ <div class="tasti"><a class="tasto" href="https://claude.ai/artifact/YQqW8s12tNvaZ4inVB7rcz" target="_blank" rel="noopener">Entra nella villa</a><a class="tasto chiaro" href="#karedil">Foto e video</a></div></div>
+</div>
+<p class="nota"><strong>Per Alessio Ennio Cocco.</strong> Anteprima dimostrativa: tre case da visitare in 3D dal telefono o dal computer, con la veste BARNES.</p>
+
+<section class="casa" id="karedil">
+ <div class="due">
+  <div class="testo"><h2>Una casa di pietra tra Palau e Santa Teresa</h2>
+   <p>Villa indipendente su un piano, con soggiorno sotto le travi, due camere e una veranda aperta verso il mare. Il giardino è privato e la zona barbecue è riparata tra i graniti.</p>
+   <dl class="dati"><div><dd>60,57 <small>m²</small></dd><dt>Interni</dt></div><div><dd>35 <small>m²</small></dd><dt>Terrazza panoramica</dt></div><div><dd>24 <small>m²</small></dd><dt>Zona barbecue</dt></div></dl>
+   <div class="tasti"><a class="tasto" href="https://claude.ai/artifact/YQqW8s12tNvaZ4inVB7rcz" target="_blank" rel="noopener">Entra nella villa</a></div></div>
+  <div class="film"><video src="video/karedil.mp4" poster="foto/k-soggiorno.webp" preload="none" playsinline></video><button type="button" aria-label="Guarda il video di Villa Karedil"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 1l14 8-14 8z" fill="#fff"/></svg><span>Guarda il video</span></button></div>
+ </div>
+ <div class="foto">
+  <button type="button" class="l"><img src="foto/k-pranzo-m.webp" data-g="foto/k-pranzo.webp" loading="lazy" alt="Soggiorno e zona pranzo sotto le travi in legno"></button>
+  <button type="button" class="a"><img src="foto/k-veranda-m.webp" data-g="foto/k-veranda.webp" loading="lazy" alt="Veranda con vista sulle isole"></button>
+  <button type="button" class="a"><img src="foto/k-bagno-m.webp" data-g="foto/k-bagno.webp" loading="lazy" alt="Bagno con lavabo in pietra e doccia verde"></button>
+  <button type="button" class="l"><img src="foto/k-camera-m.webp" data-g="foto/k-camera.webp" loading="lazy" alt="Camera matrimoniale con parete azzurra"></button>
+ </div>
+ <div class="pianta"><div><h3>La pianta</h3><p>Soggiorno e cucina al centro, zona notte a destra, veranda davanti e barbecue sul retro.</p></div><img src="foto/k-pianta.webp" loading="lazy" width="2000" height="1517" alt="Pianta di Villa Karedil con giardino, veranda e zona barbecue"></div>
+</section>
+
+<section class="casa" id="mare">
+ <div class="due gira">
+  <div class="testo"><h2>Villa sul Mare</h2>
+   <p>Due piani di vetro e pietra davanti alla spiaggia. Il soggiorno a doppia altezza guarda la piscina, sopra ci sono il cinema con il bar e la camera padronale.</p>
+   <div class="tasti"><a class="tasto" href="https://aledesogusbusiness-hue.github.io/ATRIUM/mare/?m=barnes">Entra nella villa</a></div></div>
+  <a class="film" href="https://aledesogusbusiness-hue.github.io/ATRIUM/mare/?m=barnes" aria-label="Entra nella casa"><img src="foto/m-1.webp" loading="lazy" alt="" style="height:100%;object-fit:cover"></a>
+ </div>
+ <div class="foto">
+  <button type="button" class="m"><img src="foto/m-2-m.webp" data-g="foto/m-2.webp" loading="lazy" alt="Villa sul Mare vista dalla piscina"></button>
+  <button type="button" class="m"><img src="foto/m-3-m.webp" data-g="foto/m-3.webp" loading="lazy" alt="Cucina con isola e sgabelli davanti alla palestra a vetri"></button>
+  <button type="button" class="m"><img src="foto/m-4-m.webp" data-g="foto/m-4.webp" loading="lazy" alt="Terrazza con piscina e lettini davanti al mare"></button>
+  <button type="button" class="m"><img src="foto/m-5-m.webp" data-g="foto/m-5.webp" loading="lazy" alt="Piscina a filo della terrazza, con la baia di fronte"></button>
+ </div>
+</section>
+
+<section class="casa" id="gemme">
+ <div class="due">
+  <div class="testo"><h2>Via delle Gemme</h2>
+   <p>Interni moderni in marmo e rovere chiaro, su due piani intorno alla scala. Fuori, il giardino con la piscina.</p>
+   <div class="tasti"><a class="tasto" href="https://aledesogusbusiness-hue.github.io/ATRIUM/gemme/?m=barnes">Entra nella casa</a></div></div>
+  <a class="film" href="https://aledesogusbusiness-hue.github.io/ATRIUM/gemme/?m=barnes" aria-label="Entra nella casa"><img src="foto/g-1.webp" loading="lazy" alt="" style="height:100%;object-fit:cover"></a>
+ </div>
+ 
+</section>
+</main>
+<footer>
+ <img class="barnes" src="barnes.png" width="400" height="80" alt="BARNES">
+ <address>BARNES Sardegna<br>Via Aga Khan 1, 07021 Porto Cervo (SS)</address>
+ <div class="fine"><p>Anteprima dimostrativa preparata da ATRIUM, non è un sito ufficiale BARNES. Immagini, video e visite sono ricostruzioni 3D.</p><span class="atrium">ATRIUM<i></i></span></div>
+</footer>
+<dialog aria-label="Foto"><img alt=""><button type="button" class="x" aria-label="Chiudi"><svg viewBox="0 0 22 22" stroke="#fff" stroke-width="1.6"><path d="M3 3l16 16M19 3L3 19"/></svg></button><button type="button" class="p" aria-label="Foto precedente"><svg viewBox="0 0 22 22" fill="none" stroke="#fff" stroke-width="1.6"><path d="M14 3l-8 8 8 8"/></svg></button><button type="button" class="s" aria-label="Foto successiva"><svg viewBox="0 0 22 22" fill="none" stroke="#fff" stroke-width="1.6"><path d="M8 3l8 8-8 8"/></svg></button></dialog>
+<script>
+for(const f of document.querySelectorAll('div.film')){const v=f.querySelector('video');f.querySelector('button').onclick=()=>{for(const o of document.querySelectorAll('video'))if(o!==v)o.pause();f.classList.add('va');v.controls=true;v.play().catch(()=>{});v.focus()}}
+const D=document.querySelector('dialog'),G=D.querySelector('img');let L=[],i=0;
+const vai=n=>{i=(n+L.length)%L.length;G.src=L[i].dataset.g;G.alt=L[i].alt};
+for(const b of document.querySelectorAll('.foto button'))b.onclick=()=>{L=[...b.parentNode.querySelectorAll('img')];vai(L.indexOf(b.firstElementChild));D.showModal()};
+D.querySelector('.x').onclick=()=>D.close();D.querySelector('.p').onclick=()=>vai(i-1);D.querySelector('.s').onclick=()=>vai(i+1);
+D.onkeydown=e=>{if(e.key==='ArrowLeft')vai(i-1);if(e.key==='ArrowRight')vai(i+1)};D.onclick=e=>{if(e.target===G&&!tr)D.close()};
+let x0=0,tr=0;G.onpointerdown=e=>{x0=e.clientX;tr=0};G.onpointerup=e=>{const d=e.clientX-x0;if(Math.abs(d)>45){tr=1;vai(i+(d<0?1:-1));setTimeout(()=>tr=0,60)}};G.draggable=false;
+</script>
+</body>
+</html>
