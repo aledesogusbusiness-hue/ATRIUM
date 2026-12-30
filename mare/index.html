@@ -84,6 +84,7 @@ body.chiusa #dock{transform:translateY(calc(100% - 60px - var(--giu)))}
 <div id="p-giro" role="tabpanel" aria-labelledby="t-giro" hidden><p id="dove">Una passeggiata da sola in tutta la villa, su per la scala e fuori in terrazza.</p><div class="azioni"><button class="pieno" id="avvia" type="button">Avvia il giro</button></div></div>
 </section><p id="avviso" role="status"></p><div id="carico" role="status"><b></b><span></span><i><i></i></i></div>
 <div id="vr-info" role="dialog" aria-label="Visita in VR" hidden><p></p><button type="button">Ho capito</button></div><div id="attesa" role="status"><div class="marca">ATRIUM<i></i></div><b>Villa sul Mare</b><span id="testo">Carico la casa</span><div id="barra"><i></i></div></div>
+<script>/* veste del cliente: ?m=barnes */if(/[?&]m=barnes\b/.test(location.search)){const r=document.documentElement.style;r.setProperty('--terra','#c70a33');r.setProperty('--terra2','#e8536f');r.setProperty('--ink','#fff');for(const m of document.querySelectorAll('.marca'))m.innerHTML='<img src="../barnes/barnes.png" alt="BARNES" width="80" height="16" style="filter:invert(1);display:block">'}</script>
 <script type="module">
 // Motore 3D ATRIUM per gaussiane: WebGL2 puro, nessuna libreria. Piu' scene in memoria insieme, dissolvenza tra due scene, ordinamento in un processo a parte.
 const LAVORO=`const S={};let coda=Promise.resolve();
