@@ -1,0 +1,3030 @@
+{
+  "title": "Villa Via delle Gemme",
+  "method": "geometry-projected-panorama",
+  "specRevision": "r012-due-livelli-revisionato",
+  "sourceGeometrySha256": "02ba3117abae07e9003da765dcffc09d9172ac401472c0dbc6e3bd88a99bab61",
+  "eyeHeightAboveFloor": 1.65,
+  "gridSpacing": 0.9,
+  "bodyClearanceRadius": 0.28,
+  "logicalRooms": [
+    {
+      "id": "R01",
+      "label": "Camera 1",
+      "floor": 1,
+      "floor_id": "F00",
+      "markerVisible": true,
+      "viewpointIds": [
+        "R01_v000",
+        "R01_v001",
+        "R01_v002"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "R01_v000"
+    },
+    {
+      "id": "R02",
+      "label": "Camera 2",
+      "floor": 1,
+      "floor_id": "F00",
+      "markerVisible": true,
+      "viewpointIds": [
+        "R02_v000",
+        "R02_v001",
+        "R02_v002",
+        "R02_v003",
+        "R02_v004"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "R02_v000"
+    },
+    {
+      "id": "R04",
+      "label": "Cucina",
+      "floor": 1,
+      "floor_id": "F00",
+      "markerVisible": true,
+      "viewpointIds": [
+        "R04_v000",
+        "R04_v001",
+        "R04_v002"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "R04_v000"
+    },
+    {
+      "id": "R05",
+      "label": "Studio",
+      "floor": 1,
+      "floor_id": "F00",
+      "markerVisible": true,
+      "viewpointIds": [
+        "R05_v000",
+        "R05_v001"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "R05_v000"
+    },
+    {
+      "id": "R06",
+      "label": "Bagno 2",
+      "floor": 1,
+      "floor_id": "F00",
+      "markerVisible": true,
+      "viewpointIds": [
+        "R06_v000"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "R06_v000"
+    },
+    {
+      "id": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "floor_id": "F00",
+      "markerVisible": true,
+      "viewpointIds": [
+        "R07_v000",
+        "R07_v002",
+        "R07_v003",
+        "R07_v004",
+        "R07_v005",
+        "R07_v006",
+        "R07_v007",
+        "R07_v008",
+        "R07_v009",
+        "R07_v011",
+        "R07_v012",
+        "R07_v013",
+        "R07_v014",
+        "R07_v015",
+        "R07_v016",
+        "R07_v017"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "R07_v000"
+    },
+    {
+      "id": "R08",
+      "label": "Disimpegno",
+      "floor": 1,
+      "floor_id": "F00",
+      "markerVisible": true,
+      "viewpointIds": [
+        "R08_v000",
+        "R08_v001",
+        "R08_v002",
+        "R08_v003"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "R08_v000"
+    },
+    {
+      "id": "R09",
+      "label": "Ingresso 1",
+      "floor": 1,
+      "floor_id": "F00",
+      "markerVisible": true,
+      "viewpointIds": [
+        "R09_v000",
+        "R09_v001",
+        "R09_v002"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "R09_v000"
+    },
+    {
+      "id": "R10",
+      "label": "Ingresso 2",
+      "floor": 1,
+      "floor_id": "F00",
+      "markerVisible": true,
+      "viewpointIds": [
+        "R10_v000",
+        "R10_v001"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "R10_v000"
+    },
+    {
+      "id": "U_R01",
+      "label": "Camera matrimoniale proposta",
+      "floor": 2,
+      "floor_id": "F01",
+      "markerVisible": true,
+      "viewpointIds": [
+        "U_R01_v000",
+        "U_R01_v001",
+        "U_R01_v002"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "U_R01_v000"
+    },
+    {
+      "id": "U_R02",
+      "label": "Seconda camera proposta",
+      "floor": 2,
+      "floor_id": "F01",
+      "markerVisible": true,
+      "viewpointIds": [
+        "U_R02_v000",
+        "U_R02_v001",
+        "U_R02_v002",
+        "U_R02_v003",
+        "U_R02_v004"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "U_R02_v000"
+    },
+    {
+      "id": "U_R04",
+      "label": "Studio e arrivo scala proposto",
+      "floor": 2,
+      "floor_id": "F01",
+      "markerVisible": true,
+      "viewpointIds": [
+        "U_R04_v000",
+        "U_R04_v001"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "U_R04_v000"
+    },
+    {
+      "id": "U_R05",
+      "label": "Studio ospiti proposto",
+      "floor": 2,
+      "floor_id": "F01",
+      "markerVisible": true,
+      "viewpointIds": [
+        "U_R05_v000"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "U_R05_v000"
+    },
+    {
+      "id": "U_R06",
+      "label": "Secondo bagno superiore proposto",
+      "floor": 2,
+      "floor_id": "F01",
+      "markerVisible": true,
+      "viewpointIds": [
+        "U_R06_v000"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "U_R06_v000"
+    },
+    {
+      "id": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "floor_id": "F01",
+      "markerVisible": true,
+      "viewpointIds": [
+        "U_R07_v000",
+        "U_R07_v002",
+        "U_R07_v003",
+        "U_R07_v004",
+        "U_R07_v005",
+        "U_R07_v006",
+        "U_R07_v007",
+        "U_R07_v009",
+        "U_R07_v010",
+        "U_R07_v011",
+        "U_R07_v012",
+        "U_R07_v013",
+        "U_R07_v014"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "U_R07_v000"
+    },
+    {
+      "id": "U_R08",
+      "label": "Disimpegno notte proposto",
+      "floor": 2,
+      "floor_id": "F01",
+      "markerVisible": true,
+      "viewpointIds": [
+        "U_R08_v000",
+        "U_R08_v001",
+        "U_R08_v002",
+        "U_R08_v003"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "U_R08_v000"
+    },
+    {
+      "id": "U_R09",
+      "label": "Ingresso allo studio proposto",
+      "floor": 2,
+      "floor_id": "F01",
+      "markerVisible": true,
+      "viewpointIds": [
+        "U_R09_v000",
+        "U_R09_v001",
+        "U_R09_v002"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "U_R09_v000"
+    },
+    {
+      "id": "U_R10",
+      "label": "Corridoio notte proposto",
+      "floor": 2,
+      "floor_id": "F01",
+      "markerVisible": true,
+      "viewpointIds": [
+        "U_R10_v000",
+        "U_R10_v001"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "U_R10_v000"
+    },
+    {
+      "id": "U_R11",
+      "label": "Pianerottolo scala proposto",
+      "floor": 2,
+      "floor_id": "F01",
+      "markerVisible": false,
+      "viewpointIds": [
+        "U_R11_v000"
+      ],
+      "status": "planned_2d_requires_mesh_clearance_check",
+      "anchorId": "U_R11_v000"
+    },
+    {
+      "id": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "markerVisible": true,
+      "viewpointIds": [
+        "EXT_FRONT_v000",
+        "EXT_FRONT_v001",
+        "EXT_FRONT_v002",
+        "EXT_FRONT_v003",
+        "EXT_FRONT_v004",
+        "EXT_FRONT_v005",
+        "EXT_FRONT_v006",
+        "EXT_FRONT_v007",
+        "EXT_FRONT_v008",
+        "EXT_FRONT_v009",
+        "EXT_FRONT_v010",
+        "EXT_FRONT_v011",
+        "EXT_FRONT_v012",
+        "EXT_FRONT_v013",
+        "EXT_FRONT_v014"
+      ],
+      "anchorId": "EXT_FRONT_v000",
+      "status": "mesh_checked"
+    },
+    {
+      "id": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "markerVisible": true,
+      "viewpointIds": [
+        "EXT_SIDE_v000",
+        "EXT_SIDE_v001",
+        "EXT_SIDE_v002",
+        "EXT_SIDE_v003",
+        "EXT_SIDE_v004",
+        "EXT_SIDE_v005",
+        "EXT_SIDE_v006",
+        "EXT_SIDE_v007",
+        "EXT_SIDE_v008",
+        "EXT_SIDE_v009",
+        "EXT_SIDE_v010",
+        "EXT_SIDE_v011",
+        "EXT_SIDE_v012",
+        "EXT_SIDE_v013",
+        "EXT_SIDE_v014",
+        "EXT_SIDE_v015"
+      ],
+      "anchorId": "EXT_SIDE_v000",
+      "status": "mesh_checked"
+    },
+    {
+      "id": "EXT_POOL",
+      "label": "Piscina",
+      "floor": 0,
+      "markerVisible": true,
+      "viewpointIds": [
+        "EXT_POOL_v000",
+        "EXT_POOL_v001",
+        "EXT_POOL_v002",
+        "EXT_POOL_v003",
+        "EXT_POOL_v004",
+        "EXT_POOL_v005"
+      ],
+      "anchorId": "EXT_POOL_v000",
+      "status": "mesh_checked"
+    },
+    {
+      "id": "STAIR",
+      "label": "Scala",
+      "floor": 1,
+      "markerVisible": false,
+      "viewpointIds": [
+        "STAIR_v000",
+        "STAIR_v001",
+        "STAIR_v002",
+        "STAIR_v003",
+        "STAIR_v004",
+        "STAIR_v005",
+        "STAIR_v006"
+      ],
+      "anchorId": "STAIR_v000",
+      "status": "mesh_checked"
+    },
+    {
+      "id": "R03",
+      "label": "Bagno 1",
+      "floor": 1,
+      "markerVisible": true,
+      "viewpointIds": [
+        "R03_v000",
+        "R03_v001"
+      ],
+      "anchorId": "R03_v000",
+      "status": "mesh_checked"
+    },
+    {
+      "id": "U_R03",
+      "label": "Bagno superiore proposto",
+      "floor": 2,
+      "markerVisible": true,
+      "viewpointIds": [
+        "U_R03_v000",
+        "U_R03_v001"
+      ],
+      "anchorId": "U_R03_v000",
+      "status": "mesh_checked"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "EXT_FRONT_v000",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        6.5,
+        1.6638766527175903,
+        -1.7999999523162842
+      ],
+      "blender_position": [
+        6.5,
+        1.7999999523162842,
+        1.6638766527175903
+      ],
+      "yaw": -0.2615174720190065,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v000.webp",
+      "primary": true,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v001",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        6.5,
+        1.6638766527175903,
+        -3.200000047683716
+      ],
+      "blender_position": [
+        6.5,
+        3.200000047683716,
+        1.6638766527175903
+      ],
+      "yaw": -0.30081300342113565,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v001.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v002",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        6.5,
+        1.6703258752822876,
+        -4.199999809265137
+      ],
+      "blender_position": [
+        6.5,
+        4.199999809265137,
+        1.6703258752822876
+      ],
+      "yaw": -0.3366748193867272,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v002.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v003",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        8.0,
+        1.6638766527175903,
+        -1.7999999523162842
+      ],
+      "blender_position": [
+        8.0,
+        1.7999999523162842,
+        1.6638766527175903
+      ],
+      "yaw": -0.1200087705550002,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v003.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v004",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        8.0,
+        1.6638766527175903,
+        -3.200000047683716
+      ],
+      "blender_position": [
+        8.0,
+        3.200000047683716,
+        1.6638766527175903
+      ],
+      "yaw": -0.1388730307169442,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v004.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v005",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        8.0,
+        1.6703258752822876,
+        -4.199999809265137
+      ],
+      "blender_position": [
+        8.0,
+        4.199999809265137,
+        1.6703258752822876
+      ],
+      "yaw": -0.15640436562768076,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v005.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v006",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        9.5,
+        1.6638766527175903,
+        -1.7999999523162842
+      ],
+      "blender_position": [
+        9.5,
+        1.7999999523162842,
+        1.6638766527175903
+      ],
+      "yaw": 0.026464408256406346,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v006.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v007",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        9.5,
+        1.6638766527175903,
+        -3.200000047683716
+      ],
+      "blender_position": [
+        9.5,
+        3.200000047683716,
+        1.6638766527175903
+      ],
+      "yaw": 0.030672195927819074,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v007.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v008",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        9.5,
+        1.6703258752822876,
+        -4.199999809265137
+      ],
+      "blender_position": [
+        9.5,
+        4.199999809265137,
+        1.6703258752822876
+      ],
+      "yaw": 0.03460156887527306,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v008.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v009",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        11.0,
+        1.6638766527175903,
+        -1.7999999523162842
+      ],
+      "blender_position": [
+        11.0,
+        1.7999999523162842,
+        1.6638766527175903
+      ],
+      "yaw": 0.17181842129288397,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v009.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v010",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        11.0,
+        1.6638764142990112,
+        -3.200000047683716
+      ],
+      "blender_position": [
+        11.0,
+        3.200000047683716,
+        1.6638764142990112
+      ],
+      "yaw": 0.19848797803013793,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v010.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v011",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        11.0,
+        1.6703258752822876,
+        -4.199999809265137
+      ],
+      "blender_position": [
+        11.0,
+        4.199999809265137,
+        1.6703258752822876
+      ],
+      "yaw": 0.22314409907474853,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v011.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v012",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        12.5,
+        1.6638766527175903,
+        -1.7999999523162842
+      ],
+      "blender_position": [
+        12.5,
+        1.7999999523162842,
+        1.6638766527175903
+      ],
+      "yaw": 0.31023644854647053,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v012.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v013",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        12.5,
+        1.6638765335083008,
+        -3.200000047683716
+      ],
+      "blender_position": [
+        12.5,
+        3.200000047683716,
+        1.6638765335083008
+      ],
+      "yaw": 0.35577853358226624,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v013.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_FRONT_v014",
+      "roomId": "EXT_FRONT",
+      "label": "Ingresso e giardino",
+      "floor": 0,
+      "position": [
+        12.5,
+        1.6703258752822876,
+        -4.199999809265137
+      ],
+      "blender_position": [
+        12.5,
+        4.199999809265137,
+        1.6703258752822876
+      ],
+      "yaw": 0.39697392660133674,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_FRONT_v014.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_POOL_v000",
+      "roomId": "EXT_POOL",
+      "label": "Piscina",
+      "floor": 0,
+      "position": [
+        5.0,
+        1.6703258752822876,
+        -20.5
+      ],
+      "blender_position": [
+        5.0,
+        20.5,
+        1.6703258752822876
+      ],
+      "yaw": -2.6798291685959432,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_POOL_v000.webp",
+      "primary": true,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_POOL_v001",
+      "roomId": "EXT_POOL",
+      "label": "Piscina",
+      "floor": 0,
+      "position": [
+        5.0,
+        1.6292589902877808,
+        -22.200000762939453
+      ],
+      "blender_position": [
+        5.0,
+        22.200000762939453,
+        1.6292589902877808
+      ],
+      "yaw": -2.7484734236593296,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_POOL_v001.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_POOL_v002",
+      "roomId": "EXT_POOL",
+      "label": "Piscina",
+      "floor": 0,
+      "position": [
+        7.5,
+        1.700323224067688,
+        -20.5
+      ],
+      "blender_position": [
+        7.5,
+        20.5,
+        1.700323224067688
+      ],
+      "yaw": -2.9408057434135118,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_POOL_v002.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_POOL_v003",
+      "roomId": "EXT_POOL",
+      "label": "Piscina",
+      "floor": 0,
+      "position": [
+        10.0,
+        1.700323462486267,
+        -20.5
+      ],
+      "blender_position": [
+        10.0,
+        20.5,
+        1.700323462486267
+      ],
+      "yaw": 3.05125100123563,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_POOL_v003.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_POOL_v004",
+      "roomId": "EXT_POOL",
+      "label": "Piscina",
+      "floor": 0,
+      "position": [
+        12.5,
+        1.7003233432769775,
+        -20.5
+      ],
+      "blender_position": [
+        12.5,
+        20.5,
+        1.7003233432769775
+      ],
+      "yaw": 2.7743399865040983,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_POOL_v004.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_POOL_v005",
+      "roomId": "EXT_POOL",
+      "label": "Piscina",
+      "floor": 0,
+      "position": [
+        14.5,
+        1.7003233432769775,
+        -20.5
+      ],
+      "blender_position": [
+        14.5,
+        20.5,
+        1.7003233432769775
+      ],
+      "yaw": 2.5865969262512065,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_POOL_v005.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v000",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        2.799999952316284,
+        1.6292593479156494,
+        -6.0
+      ],
+      "blender_position": [
+        2.799999952316284,
+        6.0,
+        1.6292593479156494
+      ],
+      "yaw": -0.8199780984225485,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v000.webp",
+      "primary": true,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v001",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        2.799999952316284,
+        1.6292591094970703,
+        -9.0
+      ],
+      "blender_position": [
+        2.799999952316284,
+        9.0,
+        1.6292591094970703
+      ],
+      "yaw": -1.134254309595028,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v001.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v002",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        2.799999952316284,
+        1.6292591094970703,
+        -15.0
+      ],
+      "blender_position": [
+        2.799999952316284,
+        15.0,
+        1.6292591094970703
+      ],
+      "yaw": -2.0073383439947654,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v002.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v003",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        3.9000000953674316,
+        1.6703258752822876,
+        -6.0
+      ],
+      "blender_position": [
+        3.9000000953674316,
+        6.0,
+        1.6703258752822876
+      ],
+      "yaw": -0.7263319102281213,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v003.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v004",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        3.9000000953674316,
+        1.6703258752822876,
+        -9.0
+      ],
+      "blender_position": [
+        3.9000000953674316,
+        9.0,
+        1.6703258752822876
+      ],
+      "yaw": -1.058139677320585,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v004.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v005",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        3.9000000953674316,
+        1.6703258752822876,
+        -12.0
+      ],
+      "blender_position": [
+        3.9000000953674316,
+        12.0,
+        1.6703258752822876
+      ],
+      "yaw": -1.5707963267948966,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v005.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v006",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        3.9000000953674316,
+        1.6703258752822876,
+        -15.0
+      ],
+      "blender_position": [
+        3.9000000953674316,
+        15.0,
+        1.6703258752822876
+      ],
+      "yaw": -2.0834529762692084,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v006.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v007",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        3.9000000953674316,
+        1.6703258752822876,
+        -18.0
+      ],
+      "blender_position": [
+        3.9000000953674316,
+        18.0,
+        1.6703258752822876
+      ],
+      "yaw": -2.415260743361672,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v007.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v008",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        14.5,
+        1.6703259944915771,
+        -6.0
+      ],
+      "blender_position": [
+        14.5,
+        6.0,
+        1.6703259944915771
+      ],
+      "yaw": 0.7207147894736314,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v008.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v009",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        14.5,
+        1.6703258752822876,
+        -9.0
+      ],
+      "blender_position": [
+        14.5,
+        9.0,
+        1.6703258752822876
+      ],
+      "yaw": 1.0532865375350458,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v009.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v010",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        14.5,
+        1.6703258752822876,
+        -12.0
+      ],
+      "blender_position": [
+        14.5,
+        12.0,
+        1.6703258752822876
+      ],
+      "yaw": 1.5707963267948966,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v010.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v011",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        14.5,
+        1.6703258752822876,
+        -18.0
+      ],
+      "blender_position": [
+        14.5,
+        18.0,
+        1.6703258752822876
+      ],
+      "yaw": 2.4208778641161617,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v011.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v012",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        15.600000381469727,
+        1.6577726602554321,
+        -6.0
+      ],
+      "blender_position": [
+        15.600000381469727,
+        6.0,
+        1.6577726602554321
+      ],
+      "yaw": 0.8153003231600207,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v012.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v013",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        15.600000381469727,
+        1.6577726602554321,
+        -9.0
+      ],
+      "blender_position": [
+        15.600000381469727,
+        9.0,
+        1.6577726602554321
+      ],
+      "yaw": 1.130651377974315,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v013.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v014",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        15.600000381469727,
+        1.6577726602554321,
+        -12.0
+      ],
+      "blender_position": [
+        15.600000381469727,
+        12.0,
+        1.6577726602554321
+      ],
+      "yaw": 1.5707963267948966,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v014.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "EXT_SIDE_v015",
+      "roomId": "EXT_SIDE",
+      "label": "Giardino laterale",
+      "floor": 0,
+      "position": [
+        15.600000381469727,
+        1.6292589902877808,
+        -18.0
+      ],
+      "blender_position": [
+        15.600000381469727,
+        18.0,
+        1.6292589902877808
+      ],
+      "yaw": 2.3262923304297725,
+      "pitch": 0,
+      "image": "panos-interactive/EXT_SIDE_v015.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R01_v000",
+      "roomId": "R01",
+      "label": "Camera 1",
+      "floor": 1,
+      "position": [
+        6.955,
+        1.85,
+        -15.98
+      ],
+      "blender_position": [
+        6.955,
+        15.98,
+        1.85
+      ],
+      "yaw": -0.22656180896504205,
+      "pitch": 0,
+      "image": "panos-interactive/R01_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R01_v001",
+      "roomId": "R01",
+      "label": "Camera 1",
+      "floor": 1,
+      "position": [
+        6.055,
+        1.85,
+        -18.68
+      ],
+      "blender_position": [
+        6.055,
+        18.68,
+        1.85
+      ],
+      "yaw": -2.480649683328775,
+      "pitch": 0,
+      "image": "panos-interactive/R01_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R01_v002",
+      "roomId": "R01",
+      "label": "Camera 1",
+      "floor": 1,
+      "position": [
+        7.855,
+        1.85,
+        -15.98
+      ],
+      "blender_position": [
+        7.855,
+        15.98,
+        1.85
+      ],
+      "yaw": 0.4841181963088205,
+      "pitch": 0,
+      "image": "panos-interactive/R01_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R02_v000",
+      "roomId": "R02",
+      "label": "Camera 2",
+      "floor": 1,
+      "position": [
+        11.865,
+        1.85,
+        -16.88
+      ],
+      "blender_position": [
+        11.865,
+        16.88,
+        1.85
+      ],
+      "yaw": 1.3295559640108316,
+      "pitch": 0,
+      "image": "panos-interactive/R02_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R02_v001",
+      "roomId": "R02",
+      "label": "Camera 2",
+      "floor": 1,
+      "position": [
+        10.065,
+        1.85,
+        -15.98
+      ],
+      "blender_position": [
+        10.065,
+        15.98,
+        1.85
+      ],
+      "yaw": -0.8370376065104467,
+      "pitch": 0,
+      "image": "panos-interactive/R02_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R02_v002",
+      "roomId": "R02",
+      "label": "Camera 2",
+      "floor": 1,
+      "position": [
+        10.965,
+        1.85,
+        -15.98
+      ],
+      "blender_position": [
+        10.965,
+        15.98,
+        1.85
+      ],
+      "yaw": -0.2505465343197853,
+      "pitch": 0,
+      "image": "panos-interactive/R02_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R02_v003",
+      "roomId": "R02",
+      "label": "Camera 2",
+      "floor": 1,
+      "position": [
+        11.865,
+        1.85,
+        -15.98
+      ],
+      "blender_position": [
+        11.865,
+        15.98,
+        1.85
+      ],
+      "yaw": 0.5383259932104117,
+      "pitch": 0,
+      "image": "panos-interactive/R02_v003.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R02_v004",
+      "roomId": "R02",
+      "label": "Camera 2",
+      "floor": 1,
+      "position": [
+        11.865,
+        1.85,
+        -17.78
+      ],
+      "blender_position": [
+        11.865,
+        17.78,
+        1.85
+      ],
+      "yaw": 2.439636654963666,
+      "pitch": 0,
+      "image": "panos-interactive/R02_v004.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R03_v000",
+      "roomId": "R03",
+      "label": "Bagno 1",
+      "floor": 1,
+      "position": [
+        5.644999980926514,
+        1.990047812461853,
+        -13.520000457763672
+      ],
+      "blender_position": [
+        5.644999980926514,
+        13.520000457763672,
+        1.990047812461853
+      ],
+      "yaw": -1.9718102029961626,
+      "pitch": 0,
+      "image": "panos-interactive/R03_v000.webp",
+      "primary": true,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R03_v001",
+      "roomId": "R03",
+      "label": "Bagno 1",
+      "floor": 1,
+      "position": [
+        6.445000171661377,
+        1.8739919662475586,
+        -14.119999885559082
+      ],
+      "blender_position": [
+        6.445000171661377,
+        14.119999885559082,
+        1.8739919662475586
+      ],
+      "yaw": -2.2214401712575937,
+      "pitch": 0,
+      "image": "panos-interactive/R03_v001.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R04_v000",
+      "roomId": "R04",
+      "label": "Cucina",
+      "floor": 1,
+      "position": [
+        6.955,
+        1.85,
+        -11.23
+      ],
+      "blender_position": [
+        6.955,
+        11.23,
+        1.85
+      ],
+      "yaw": -0.43779130364154695,
+      "pitch": 0,
+      "image": "panos-interactive/R04_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R04_v001",
+      "roomId": "R04",
+      "label": "Cucina",
+      "floor": 1,
+      "position": [
+        6.055,
+        1.85,
+        -11.23
+      ],
+      "blender_position": [
+        6.055,
+        11.23,
+        1.85
+      ],
+      "yaw": -1.1734719636223256,
+      "pitch": 0,
+      "image": "panos-interactive/R04_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R04_v002",
+      "roomId": "R04",
+      "label": "Cucina",
+      "floor": 1,
+      "position": [
+        7.855,
+        1.85,
+        -11.23
+      ],
+      "blender_position": [
+        7.855,
+        11.23,
+        1.85
+      ],
+      "yaw": 0.9660167739817158,
+      "pitch": 0,
+      "image": "panos-interactive/R04_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R05_v000",
+      "roomId": "R05",
+      "label": "Studio",
+      "floor": 1,
+      "position": [
+        7.855,
+        1.85,
+        -8.13
+      ],
+      "blender_position": [
+        7.855,
+        8.13,
+        1.85
+      ],
+      "yaw": 1.2604089196625443,
+      "pitch": 0,
+      "image": "panos-interactive/R05_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R05_v001",
+      "roomId": "R05",
+      "label": "Studio",
+      "floor": 1,
+      "position": [
+        8.755,
+        1.85,
+        -8.13
+      ],
+      "blender_position": [
+        8.755,
+        8.13,
+        1.85
+      ],
+      "yaw": 1.4524705442893633,
+      "pitch": 0,
+      "image": "panos-interactive/R05_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R06_v000",
+      "roomId": "R06",
+      "label": "Bagno 2",
+      "floor": 1,
+      "position": [
+        6.275,
+        1.85,
+        -6.275
+      ],
+      "blender_position": [
+        6.275,
+        6.275,
+        1.85
+      ],
+      "yaw": 0,
+      "pitch": 0,
+      "image": "panos-interactive/R06_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v000",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        10.755,
+        1.85,
+        -8.73
+      ],
+      "blender_position": [
+        10.755,
+        8.73,
+        1.85
+      ],
+      "yaw": -0.9650226317855188,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v002",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        9.855,
+        1.85,
+        -6.93
+      ],
+      "blender_position": [
+        9.855,
+        6.93,
+        1.85
+      ],
+      "yaw": -0.5739820979921797,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v003",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        9.855,
+        1.85,
+        -7.83
+      ],
+      "blender_position": [
+        9.855,
+        7.83,
+        1.85
+      ],
+      "yaw": -0.8416421589402981,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v003.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v004",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        9.855,
+        1.85,
+        -8.73
+      ],
+      "blender_position": [
+        9.855,
+        8.73,
+        1.85
+      ],
+      "yaw": -1.3350223159599626,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v004.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v005",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        9.855,
+        1.85,
+        -9.63
+      ],
+      "blender_position": [
+        9.855,
+        9.63,
+        1.85
+      ],
+      "yaw": -1.962383064464538,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v005.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v006",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        9.855,
+        1.85,
+        -10.53
+      ],
+      "blender_position": [
+        9.855,
+        10.53,
+        1.85
+      ],
+      "yaw": -2.3881594572463545,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v006.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v007",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        9.855,
+        1.85,
+        -11.43
+      ],
+      "blender_position": [
+        9.855,
+        11.43,
+        1.85
+      ],
+      "yaw": -2.6147676039240793,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v007.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v008",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        10.755,
+        1.85,
+        -6.03
+      ],
+      "blender_position": [
+        10.755,
+        6.03,
+        1.85
+      ],
+      "yaw": -0.15639138355022175,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v008.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v009",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        10.755,
+        1.85,
+        -9.63
+      ],
+      "blender_position": [
+        10.755,
+        9.63,
+        1.85
+      ],
+      "yaw": -2.4429305856739503,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v009.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v011",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        11.655,
+        1.85,
+        -6.03
+      ],
+      "blender_position": [
+        11.655,
+        6.03,
+        1.85
+      ],
+      "yaw": 0.13835935927460494,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v011.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v012",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        11.655,
+        1.85,
+        -9.63
+      ],
+      "blender_position": [
+        11.655,
+        9.63,
+        1.85
+      ],
+      "yaw": 2.5033460905909517,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v012.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v013",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        12.555,
+        1.85,
+        -6.03
+      ],
+      "blender_position": [
+        12.555,
+        6.03,
+        1.85
+      ],
+      "yaw": 0.41129954981713807,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v013.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v014",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        12.555,
+        1.85,
+        -9.63
+      ],
+      "blender_position": [
+        12.555,
+        9.63,
+        1.85
+      ],
+      "yaw": 1.9771963476549108,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v014.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v015",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        12.555,
+        1.85,
+        -10.53
+      ],
+      "blender_position": [
+        12.555,
+        10.53,
+        1.85
+      ],
+      "yaw": 2.408776588595226,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v015.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v016",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        12.555,
+        1.85,
+        -11.43
+      ],
+      "blender_position": [
+        12.555,
+        11.43,
+        1.85
+      ],
+      "yaw": 2.632567700999613,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v016.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R07_v017",
+      "roomId": "R07",
+      "label": "Soggiorno-pranzo",
+      "floor": 1,
+      "position": [
+        12.555,
+        1.85,
+        -12.33
+      ],
+      "blender_position": [
+        12.555,
+        12.33,
+        1.85
+      ],
+      "yaw": 2.757272509437031,
+      "pitch": 0,
+      "image": "panos-interactive/R07_v017.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R08_v000",
+      "roomId": "R08",
+      "label": "Disimpegno",
+      "floor": 1,
+      "position": [
+        9.405,
+        1.85,
+        -13.7798
+      ],
+      "blender_position": [
+        9.405,
+        13.7798,
+        1.85
+      ],
+      "yaw": -0.8012166172700185,
+      "pitch": 0,
+      "image": "panos-interactive/R08_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R08_v001",
+      "roomId": "R08",
+      "label": "Disimpegno",
+      "floor": 1,
+      "position": [
+        8.505,
+        1.85,
+        -13.7798
+      ],
+      "blender_position": [
+        8.505,
+        13.7798,
+        1.85
+      ],
+      "yaw": -1.3712454262358602,
+      "pitch": 0,
+      "image": "panos-interactive/R08_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R08_v002",
+      "roomId": "R08",
+      "label": "Disimpegno",
+      "floor": 1,
+      "position": [
+        8.505,
+        1.85,
+        -14.6798
+      ],
+      "blender_position": [
+        8.505,
+        14.6798,
+        1.85
+      ],
+      "yaw": -2.1030981525372705,
+      "pitch": 0,
+      "image": "panos-interactive/R08_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R08_v003",
+      "roomId": "R08",
+      "label": "Disimpegno",
+      "floor": 1,
+      "position": [
+        10.305,
+        1.85,
+        -13.7798
+      ],
+      "blender_position": [
+        10.305,
+        13.7798,
+        1.85
+      ],
+      "yaw": 1.236626500066397,
+      "pitch": 0,
+      "image": "panos-interactive/R08_v003.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R09_v000",
+      "roomId": "R09",
+      "label": "Ingresso 1",
+      "floor": 1,
+      "position": [
+        8.055,
+        1.85,
+        -6.03
+      ],
+      "blender_position": [
+        8.055,
+        6.03,
+        1.85
+      ],
+      "yaw": -0.785398163397448,
+      "pitch": 0,
+      "image": "panos-interactive/R09_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R09_v001",
+      "roomId": "R09",
+      "label": "Ingresso 1",
+      "floor": 1,
+      "position": [
+        8.055,
+        1.85,
+        -6.93
+      ],
+      "blender_position": [
+        8.055,
+        6.93,
+        1.85
+      ],
+      "yaw": -2.7367008673047106,
+      "pitch": 0,
+      "image": "panos-interactive/R09_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R09_v002",
+      "roomId": "R09",
+      "label": "Ingresso 1",
+      "floor": 1,
+      "position": [
+        8.955,
+        1.85,
+        -6.03
+      ],
+      "blender_position": [
+        8.955,
+        6.03,
+        1.85
+      ],
+      "yaw": 1.1659045405098136,
+      "pitch": 0,
+      "image": "panos-interactive/R09_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R10_v000",
+      "roomId": "R10",
+      "label": "Ingresso 2",
+      "floor": 1,
+      "position": [
+        12.265,
+        1.85,
+        -13.53
+      ],
+      "blender_position": [
+        12.265,
+        13.53,
+        1.85
+      ],
+      "yaw": -0.1560248430010519,
+      "pitch": 0,
+      "image": "panos-interactive/R10_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "R10_v001",
+      "roomId": "R10",
+      "label": "Ingresso 2",
+      "floor": 1,
+      "position": [
+        12.265,
+        1.85,
+        -14.43
+      ],
+      "blender_position": [
+        12.265,
+        14.43,
+        1.85
+      ],
+      "yaw": -2.9889433251945277,
+      "pitch": 0,
+      "image": "panos-interactive/R10_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "STAIR_v000",
+      "roomId": "STAIR",
+      "label": "Scala",
+      "floor": 1,
+      "position": [
+        9.214500427246094,
+        2.0539798736572266,
+        -9.850000381469727
+      ],
+      "blender_position": [
+        9.214500427246094,
+        9.850000381469727,
+        2.0539798736572266
+      ],
+      "yaw": -0.007209177430620005,
+      "pitch": 0,
+      "image": "panos-interactive/STAIR_v000.webp",
+      "primary": true,
+      "stair": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "STAIR_v001",
+      "roomId": "STAIR",
+      "label": "Scala",
+      "floor": 1,
+      "position": [
+        8.772500038146973,
+        2.4619648456573486,
+        -9.850000381469727
+      ],
+      "blender_position": [
+        8.772500038146973,
+        9.850000381469727,
+        2.4619648456573486
+      ],
+      "yaw": -0.20966351451326112,
+      "pitch": 0,
+      "image": "panos-interactive/STAIR_v001.webp",
+      "primary": false,
+      "stair": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "STAIR_v002",
+      "roomId": "STAIR",
+      "label": "Scala",
+      "floor": 1,
+      "position": [
+        8.330499649047852,
+        2.8699498176574707,
+        -9.850000381469727
+      ],
+      "blender_position": [
+        8.330499649047852,
+        9.850000381469727,
+        2.8699498176574707
+      ],
+      "yaw": -0.3962433837171541,
+      "pitch": 0,
+      "image": "panos-interactive/STAIR_v002.webp",
+      "primary": false,
+      "stair": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "STAIR_v003",
+      "roomId": "STAIR",
+      "label": "Scala",
+      "floor": 1,
+      "position": [
+        7.888500213623047,
+        3.2779347896575928,
+        -9.850000381469727
+      ],
+      "blender_position": [
+        7.888500213623047,
+        9.850000381469727,
+        3.2779347896575928
+      ],
+      "yaw": -0.5578464136767701,
+      "pitch": 0,
+      "image": "panos-interactive/STAIR_v003.webp",
+      "primary": false,
+      "stair": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "STAIR_v004",
+      "roomId": "STAIR",
+      "label": "Scala",
+      "floor": 1,
+      "position": [
+        7.446499824523926,
+        3.685919761657715,
+        -9.850000381469727
+      ],
+      "blender_position": [
+        7.446499824523926,
+        9.850000381469727,
+        3.685919761657715
+      ],
+      "yaw": -0.6924923764550477,
+      "pitch": 0,
+      "image": "panos-interactive/STAIR_v004.webp",
+      "primary": false,
+      "stair": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "STAIR_v005",
+      "roomId": "STAIR",
+      "label": "Scala",
+      "floor": 1,
+      "position": [
+        7.004499912261963,
+        4.094095230102539,
+        -9.850000381469727
+      ],
+      "blender_position": [
+        7.004499912261963,
+        9.850000381469727,
+        4.094095230102539
+      ],
+      "yaw": -0.8026516220174511,
+      "pitch": 0,
+      "image": "panos-interactive/STAIR_v005.webp",
+      "primary": false,
+      "stair": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "STAIR_v006",
+      "roomId": "STAIR",
+      "label": "Scala",
+      "floor": 1,
+      "position": [
+        6.5625,
+        4.50208044052124,
+        -9.850000381469727
+      ],
+      "blender_position": [
+        6.5625,
+        9.850000381469727,
+        4.50208044052124
+      ],
+      "yaw": -0.8924086770899229,
+      "pitch": 0,
+      "image": "panos-interactive/STAIR_v006.webp",
+      "primary": false,
+      "stair": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R01_v000",
+      "roomId": "U_R01",
+      "label": "Camera matrimoniale proposta",
+      "floor": 2,
+      "position": [
+        6.955,
+        4.91,
+        -15.98
+      ],
+      "blender_position": [
+        6.955,
+        15.98,
+        4.91
+      ],
+      "yaw": -0.22656180896504205,
+      "pitch": 0,
+      "image": "panos-interactive/U_R01_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R01_v001",
+      "roomId": "U_R01",
+      "label": "Camera matrimoniale proposta",
+      "floor": 2,
+      "position": [
+        6.055,
+        4.91,
+        -18.68
+      ],
+      "blender_position": [
+        6.055,
+        18.68,
+        4.91
+      ],
+      "yaw": -2.480649683328775,
+      "pitch": 0,
+      "image": "panos-interactive/U_R01_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R01_v002",
+      "roomId": "U_R01",
+      "label": "Camera matrimoniale proposta",
+      "floor": 2,
+      "position": [
+        7.855,
+        4.91,
+        -15.98
+      ],
+      "blender_position": [
+        7.855,
+        15.98,
+        4.91
+      ],
+      "yaw": 0.4841181963088205,
+      "pitch": 0,
+      "image": "panos-interactive/U_R01_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R02_v000",
+      "roomId": "U_R02",
+      "label": "Seconda camera proposta",
+      "floor": 2,
+      "position": [
+        11.865,
+        4.91,
+        -16.88
+      ],
+      "blender_position": [
+        11.865,
+        16.88,
+        4.91
+      ],
+      "yaw": 1.3295559640108316,
+      "pitch": 0,
+      "image": "panos-interactive/U_R02_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R02_v001",
+      "roomId": "U_R02",
+      "label": "Seconda camera proposta",
+      "floor": 2,
+      "position": [
+        10.065,
+        4.91,
+        -15.98
+      ],
+      "blender_position": [
+        10.065,
+        15.98,
+        4.91
+      ],
+      "yaw": -0.8370376065104467,
+      "pitch": 0,
+      "image": "panos-interactive/U_R02_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R02_v002",
+      "roomId": "U_R02",
+      "label": "Seconda camera proposta",
+      "floor": 2,
+      "position": [
+        10.965,
+        4.91,
+        -15.98
+      ],
+      "blender_position": [
+        10.965,
+        15.98,
+        4.91
+      ],
+      "yaw": -0.2505465343197853,
+      "pitch": 0,
+      "image": "panos-interactive/U_R02_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R02_v003",
+      "roomId": "U_R02",
+      "label": "Seconda camera proposta",
+      "floor": 2,
+      "position": [
+        11.865,
+        4.91,
+        -15.98
+      ],
+      "blender_position": [
+        11.865,
+        15.98,
+        4.91
+      ],
+      "yaw": 0.5383259932104117,
+      "pitch": 0,
+      "image": "panos-interactive/U_R02_v003.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R02_v004",
+      "roomId": "U_R02",
+      "label": "Seconda camera proposta",
+      "floor": 2,
+      "position": [
+        11.865,
+        4.91,
+        -17.78
+      ],
+      "blender_position": [
+        11.865,
+        17.78,
+        4.91
+      ],
+      "yaw": 2.439636654963666,
+      "pitch": 0,
+      "image": "panos-interactive/U_R02_v004.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R03_v000",
+      "roomId": "U_R03",
+      "label": "Bagno superiore proposto",
+      "floor": 2,
+      "position": [
+        5.644999980926514,
+        5.050047874450684,
+        -13.520000457763672
+      ],
+      "blender_position": [
+        5.644999980926514,
+        13.520000457763672,
+        5.050047874450684
+      ],
+      "yaw": -1.9718102029961626,
+      "pitch": 0,
+      "image": "panos-interactive/U_R03_v000.webp",
+      "primary": true,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R03_v001",
+      "roomId": "U_R03",
+      "label": "Bagno superiore proposto",
+      "floor": 2,
+      "position": [
+        6.445000171661377,
+        4.9339919090271,
+        -14.119999885559082
+      ],
+      "blender_position": [
+        6.445000171661377,
+        14.119999885559082,
+        4.9339919090271
+      ],
+      "yaw": -2.2214401712575937,
+      "pitch": 0,
+      "image": "panos-interactive/U_R03_v001.webp",
+      "primary": false,
+      "stair": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R04_v000",
+      "roomId": "U_R04",
+      "label": "Studio e arrivo scala proposto",
+      "floor": 2,
+      "position": [
+        6.955,
+        4.91,
+        -11.13
+      ],
+      "blender_position": [
+        6.955,
+        11.13,
+        4.91
+      ],
+      "yaw": -0.4002406570339749,
+      "pitch": 0,
+      "image": "panos-interactive/U_R04_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R04_v001",
+      "roomId": "U_R04",
+      "label": "Studio e arrivo scala proposto",
+      "floor": 2,
+      "position": [
+        7.855,
+        4.91,
+        -11.13
+      ],
+      "blender_position": [
+        7.855,
+        11.13,
+        4.91
+      ],
+      "yaw": 0.9179496956941214,
+      "pitch": 0,
+      "image": "panos-interactive/U_R04_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R05_v000",
+      "roomId": "U_R05",
+      "label": "Studio ospiti proposto",
+      "floor": 2,
+      "position": [
+        7.855,
+        4.91,
+        -8.13
+      ],
+      "blender_position": [
+        7.855,
+        8.13,
+        4.91
+      ],
+      "yaw": 1.2604089196625443,
+      "pitch": 0,
+      "image": "panos-interactive/U_R05_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R06_v000",
+      "roomId": "U_R06",
+      "label": "Secondo bagno superiore proposto",
+      "floor": 2,
+      "position": [
+        5.7585,
+        4.91,
+        -6.0463
+      ],
+      "blender_position": [
+        5.7585,
+        6.0463,
+        4.91
+      ],
+      "yaw": -1.1361500688085011,
+      "pitch": 0,
+      "image": "panos-interactive/U_R06_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v000",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        10.755,
+        4.91,
+        -8.73
+      ],
+      "blender_position": [
+        10.755,
+        8.73,
+        4.91
+      ],
+      "yaw": -0.9650226317855188,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v002",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        9.855,
+        4.91,
+        -6.93
+      ],
+      "blender_position": [
+        9.855,
+        6.93,
+        4.91
+      ],
+      "yaw": -0.5739820979921797,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v003",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        9.855,
+        4.91,
+        -7.83
+      ],
+      "blender_position": [
+        9.855,
+        7.83,
+        4.91
+      ],
+      "yaw": -0.8416421589402981,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v003.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v004",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        9.855,
+        4.91,
+        -11.43
+      ],
+      "blender_position": [
+        9.855,
+        11.43,
+        4.91
+      ],
+      "yaw": -2.6147676039240793,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v004.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v005",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        10.755,
+        4.91,
+        -6.03
+      ],
+      "blender_position": [
+        10.755,
+        6.03,
+        4.91
+      ],
+      "yaw": -0.15639138355022175,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v005.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v006",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        10.755,
+        4.91,
+        -9.63
+      ],
+      "blender_position": [
+        10.755,
+        9.63,
+        4.91
+      ],
+      "yaw": -2.4429305856739503,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v006.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v007",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        10.755,
+        4.91,
+        -11.43
+      ],
+      "blender_position": [
+        10.755,
+        11.43,
+        4.91
+      ],
+      "yaw": -2.9425179380920325,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v007.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v009",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        11.655,
+        4.91,
+        -6.03
+      ],
+      "blender_position": [
+        11.655,
+        6.03,
+        4.91
+      ],
+      "yaw": 0.13835935927460494,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v009.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v010",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        11.655,
+        4.91,
+        -9.63
+      ],
+      "blender_position": [
+        11.655,
+        9.63,
+        4.91
+      ],
+      "yaw": 2.5033460905909517,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v010.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v011",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        11.655,
+        4.91,
+        -10.53
+      ],
+      "blender_position": [
+        11.655,
+        10.53,
+        4.91
+      ],
+      "yaw": 2.8618048924532395,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v011.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v012",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        11.655,
+        4.91,
+        -11.43
+      ],
+      "blender_position": [
+        11.655,
+        11.43,
+        4.91
+      ],
+      "yaw": 2.965276540549707,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v012.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v013",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        12.555,
+        4.91,
+        -6.03
+      ],
+      "blender_position": [
+        12.555,
+        6.03,
+        4.91
+      ],
+      "yaw": 0.41129954981713807,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v013.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R07_v014",
+      "roomId": "U_R07",
+      "label": "Disimpegno e zona relax proposta",
+      "floor": 2,
+      "position": [
+        12.555,
+        4.91,
+        -12.33
+      ],
+      "blender_position": [
+        12.555,
+        12.33,
+        4.91
+      ],
+      "yaw": 2.757272509437031,
+      "pitch": 0,
+      "image": "panos-interactive/U_R07_v014.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R08_v000",
+      "roomId": "U_R08",
+      "label": "Disimpegno notte proposto",
+      "floor": 2,
+      "position": [
+        9.405,
+        4.91,
+        -13.7798
+      ],
+      "blender_position": [
+        9.405,
+        13.7798,
+        4.91
+      ],
+      "yaw": -0.8012166172700185,
+      "pitch": 0,
+      "image": "panos-interactive/U_R08_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R08_v001",
+      "roomId": "U_R08",
+      "label": "Disimpegno notte proposto",
+      "floor": 2,
+      "position": [
+        8.505,
+        4.91,
+        -13.7798
+      ],
+      "blender_position": [
+        8.505,
+        13.7798,
+        4.91
+      ],
+      "yaw": -1.3712454262358602,
+      "pitch": 0,
+      "image": "panos-interactive/U_R08_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R08_v002",
+      "roomId": "U_R08",
+      "label": "Disimpegno notte proposto",
+      "floor": 2,
+      "position": [
+        8.505,
+        4.91,
+        -14.6798
+      ],
+      "blender_position": [
+        8.505,
+        14.6798,
+        4.91
+      ],
+      "yaw": -2.1030981525372705,
+      "pitch": 0,
+      "image": "panos-interactive/U_R08_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R08_v003",
+      "roomId": "U_R08",
+      "label": "Disimpegno notte proposto",
+      "floor": 2,
+      "position": [
+        10.305,
+        4.91,
+        -13.7798
+      ],
+      "blender_position": [
+        10.305,
+        13.7798,
+        4.91
+      ],
+      "yaw": 1.236626500066397,
+      "pitch": 0,
+      "image": "panos-interactive/U_R08_v003.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R09_v000",
+      "roomId": "U_R09",
+      "label": "Ingresso allo studio proposto",
+      "floor": 2,
+      "position": [
+        8.055,
+        4.91,
+        -6.03
+      ],
+      "blender_position": [
+        8.055,
+        6.03,
+        4.91
+      ],
+      "yaw": -0.785398163397448,
+      "pitch": 0,
+      "image": "panos-interactive/U_R09_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R09_v001",
+      "roomId": "U_R09",
+      "label": "Ingresso allo studio proposto",
+      "floor": 2,
+      "position": [
+        8.055,
+        4.91,
+        -6.93
+      ],
+      "blender_position": [
+        8.055,
+        6.93,
+        4.91
+      ],
+      "yaw": -2.7367008673047106,
+      "pitch": 0,
+      "image": "panos-interactive/U_R09_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R09_v002",
+      "roomId": "U_R09",
+      "label": "Ingresso allo studio proposto",
+      "floor": 2,
+      "position": [
+        8.955,
+        4.91,
+        -6.03
+      ],
+      "blender_position": [
+        8.955,
+        6.03,
+        4.91
+      ],
+      "yaw": 1.1659045405098136,
+      "pitch": 0,
+      "image": "panos-interactive/U_R09_v002.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R10_v000",
+      "roomId": "U_R10",
+      "label": "Corridoio notte proposto",
+      "floor": 2,
+      "position": [
+        12.265,
+        4.91,
+        -13.53
+      ],
+      "blender_position": [
+        12.265,
+        13.53,
+        4.91
+      ],
+      "yaw": -0.1560248430010519,
+      "pitch": 0,
+      "image": "panos-interactive/U_R10_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R10_v001",
+      "roomId": "U_R10",
+      "label": "Corridoio notte proposto",
+      "floor": 2,
+      "position": [
+        12.265,
+        4.91,
+        -14.43
+      ],
+      "blender_position": [
+        12.265,
+        14.43,
+        4.91
+      ],
+      "yaw": -2.9889433251945277,
+      "pitch": 0,
+      "image": "panos-interactive/U_R10_v001.webp",
+      "primary": false,
+      "renderVariant": "interactive"
+    },
+    {
+      "id": "U_R11_v000",
+      "roomId": "U_R11",
+      "label": "Pianerottolo scala proposto",
+      "floor": 2,
+      "position": [
+        5.7775,
+        4.91,
+        -9.85
+      ],
+      "blender_position": [
+        5.7775,
+        9.85,
+        4.91
+      ],
+      "yaw": 0,
+      "pitch": 0,
+      "image": "panos-interactive/U_R11_v000.webp",
+      "primary": true,
+      "renderVariant": "interactive"
+    }
+  ],
+  "metricNote": "Piano terra ricostruito dalle fonti; secondo livello, scala verticale, altezze e copertura sono proposte progettuali.",
+  "validationStatus": "MESH_FLOOR_AND_BODY_CHECKED",
+  "resolution": [
+    4096,
+    2048
+  ],
+  "sourceRenderScene": "gemme-quality.blend",
+  "visualRevision": "Neutral daylight, physically based materials, ray-traced bounce lighting",
+  "isPreview": false,
+  "completedViews": 122,
+  "completedInteractiveViews": 122,
+  "plannedViews": 122,
+  "model": "villa-interactive.glb",
+  "doorModel": "doors.glb",
+  "doorConfig": "doors.json",
+  "geometryHasDoorLeaves": false
+}
