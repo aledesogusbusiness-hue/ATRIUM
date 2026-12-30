@@ -30,6 +30,7 @@ svg{display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:
 #menu button:hover{background:#ffffff12}#menu small{color:var(--fioco);font-size:13px}#menu [aria-checked=true] small{color:var(--terra2)}
 
 #leva{position:fixed;left:30px;bottom:240px;width:124px;height:124px;border-radius:50%;background:radial-gradient(circle,#1a1c1f59 0 55%,#1a1c1f8c 100%);box-shadow:inset 0 0 0 1.5px #ffffff59,0 4px 22px #0000004d;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;z-index:4;display:grid;place-items:center;transition:bottom .3s cubic-bezier(.3,.8,.3,1),opacity .25s;cursor:grab}#leva i{width:54px;height:54px;border-radius:50%;background:#f4efe6;box-shadow:0 3px 12px #00000073;transition:transform .16s ease-out;pointer-events:none}#leva.giu i{transition:none;background:#fff}#leva.giu{cursor:grabbing}body.alto #leva,body.video #leva{opacity:0;pointer-events:none}
+@media (max-height:500px) and (orientation:landscape){#leva{width:104px!important;height:104px!important}#leva i{width:46px;height:46px}#capo{left:74px!important;top:calc(16px + env(safe-area-inset-top,0px))!important}#nome{font-size:22px!important;margin-top:5px!important}#aiuto{display:none}}
 #esci{position:fixed;left:14px;top:calc(12px + env(safe-area-inset-top,0px));width:46px;height:46px;border-radius:50%;background:var(--pan);display:grid;place-items:center;z-index:5}#esci svg{width:22px;height:22px;fill:none;stroke:var(--avorio);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}#capo{left:84px!important}#nome{margin-top:8px!important}@media (max-width:819px){#capo{left:18px!important;top:calc(70px + env(safe-area-inset-top,0px))!important}#nome{margin:0!important;max-width:calc(100vw - 36px)!important;font-size:25px!important}#aiuto{margin-top:6px!important;text-shadow:0 1px 8px #000a}}
 /* camminare */
 
@@ -173,9 +174,9 @@ function creaMotore(tela){const gl=tela.getContext('webgl2',{alpha:false,antiali
   // L,A: grandezza a cui si disegna la scena; W,H: grandezza dello schermo
   disegna(St,L,A,W=L,H=A){if(tela.width!==W||tela.height!==H){tela.width=W;tela.height=H}const por=St.length>1&&St[0].x,due=!por&&St.length>1&&St[1].k>.001,pic=true;M.ultima=St[St.length-1].id;
    const quadro=n=>{let q=tele[n];if(!q||q.l<L||q.a<A||q.l>L*2.2){if(q)gl.deleteTexture(q.t);q=tele[n]={f:q?q.f:gl.createFramebuffer(),t:gl.createTexture(),l:L,a:A};gl.bindTexture(gl.TEXTURE_2D,q.t);gl.texStorage2D(gl.TEXTURE_2D,1,M.hd&&F16?gl.RGBA16F:gl.RGBA8,L,A);q.hd=M.hd;gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.bindFramebuffer(gl.FRAMEBUFFER,q.f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,q.t,0)}return q};
-   let qb=null,qa=null;for(const n of['a','b']){const q=tele[n];if(q&&(q.l!==L||q.a!==A||q.hd!==M.hd)){gl.deleteTexture(q.t);gl.deleteFramebuffer(q.f);delete tele[n]}}
-   if(due){qb=quadro('b');gl.bindFramebuffer(gl.FRAMEBUFFER,qb.f);gl.viewport(0,0,L,A);uno(St[1],L,A)}
-   if(pic){qa=quadro('a');gl.bindFramebuffer(gl.FRAMEBUFFER,qa.f)}else gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,L,A);uno(St[0],L,A);if(por)uno(St[1],L,A,true);
+   const F_=L===W?'F':'';let qb=null,qa=null;for(const n of['a'+F_,'b'+F_]){const q=tele[n];if(q&&(q.l!==L||q.a!==A||q.hd!==M.hd)){gl.deleteTexture(q.t);gl.deleteFramebuffer(q.f);delete tele[n]}}
+   if(due){qb=quadro('b'+F_);gl.bindFramebuffer(gl.FRAMEBUFFER,qb.f);gl.viewport(0,0,L,A);uno(St[1],L,A)}
+   if(pic){qa=quadro('a'+F_);gl.bindFramebuffer(gl.FRAMEBUFFER,qa.f)}else gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,L,A);uno(St[0],L,A);if(por)uno(St[1],L,A,true);
    if(due){gl.useProgram(pq);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,qb.t);gl.uniform1f(Uq.K,St[1].k);gl.bindVertexArray(vuoto);gl.drawArrays(gl.TRIANGLE_STRIP,0,3)}
    if(pic){gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,H);gl.disable(gl.BLEND);gl.useProgram(pn);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,qa.t);gl.uniform2f(Un.R,L,A);gl.uniform1f(Un.N,L===W?.42:.3+.46*(1-L/W));gl.bindVertexArray(vuoto);gl.drawArrays(gl.TRIANGLE_STRIP,0,3);gl.enable(gl.BLEND)}},
   raggio(v,x,y,larg,alt){const a=(x-larg/2)/v.f,b=(alt/2-y)/v.f-(v.oy||0)*alt/2/v.f,cy=Math.cos(v.yaw),sy=Math.sin(v.yaw),cp=Math.cos(v.pit),sp=Math.sin(v.pit),d=[cy*a+sy*sp*b-sy*cp,cp*b+sp,-sy*a+cy*sp*b-cy*cp],l=Math.hypot(...d);return d.map(q=>q/l)},
@@ -233,6 +234,8 @@ function arrivato(k,j,piena){sveglia(4);const c=pezzi[k];if(c)c.ok++;if(!piena)r
 let tienila=null;function affina(vecchia,nuova){if(!M.vista(vecchia))return;tienila={id:vecchia,nuova}}
 // ---- finezza: piena da fermi, si adatta mentre ci si muove
 const GRADI=[.62,.68,.76,.87,1];let grado=4,scala=GRADI[grado],lento=0,svelto=0,tprec=0,muove=0,fermo=0;const dpr=()=>Math.min(devicePixelRatio||1,QL[QU].d);
+// in movimento: si parte da ogni pixel dello schermo e si scende solo se l'apparecchio non regge, un gradino alla volta; da fermi sempre ogni pixel
+const MV={l:0,m:16,n:0};function moto(v){if(!MV.l)MV.l=dpr();if(v<250){MV.m+=(v-MV.m)*.08;if(++MV.n>22&&MV.m>46&&MV.l>1.5){MV.l=Math.max(1.5,MV.l*.88);MV.n=0;MV.m=30}}return Math.min(1,MV.l/dpr())}
 const lente=(L,A)=>{const fov=(innerWidth<innerHeight?72:58)*Math.PI/180,giu=B.contains('chiusa')||grande.matches?0:$('dock').offsetHeight;return{f:A/2/Math.tan(fov/2),oy:giu/innerHeight*.5}};
 // inquadratura diversa per casa da fuori e pianta
 const vista_=(k=orb.sc)=>k!=='fuori'&&CFG[k]||CFG;
@@ -255,7 +258,7 @@ function quadro(t){if(VR.on)return;requestAnimationFrame(quadro);const dt=Math.m
  if(prec){prec.u+=dt/prec.T;sveglia();muove=t;if(prec.muovi)prec.muovi(prec,morb(prec.u));if(prec.u>=1){prec=null;decidi()}}
  if(!sporco){lento=svelto=0;if(t-muove>220&&fermo<muove){fermo=t;guardaPorte()}return}sporco--;const inMoto=t-muove<140;
  if(inMoto){sporco=Math.max(sporco,2);if(sporco===2&&t-muove>120)sporco=1}
- const s=window.forza||1,W=Math.max(2,Math.round(innerWidth*dpr())),H=Math.max(2,Math.round(innerHeight*dpr())),L=Math.round(W*s),A=Math.round(H*s),l=lente(L,A),ora=adesso(),str=[];
+ const s=window.forza||(inMoto?moto(vero):1),W=Math.max(2,Math.round(innerWidth*dpr())),H=Math.max(2,Math.round(innerHeight*dpr())),L=Math.round(W*s),A=Math.round(H*s),l=lente(L,A),ora=adesso(),str=[];
  // finche' il dettaglio pieno non e' ordinato si continua a mostrare la versione leggera, poi si sfuma
  if(tienila&&ora.id===tienila.nuova){M.scalda(ora.id,{...ora,...l},L,A);if(M.vista(ora.id)&&!prec&&!passa){prec={id:tienila.id,segue:true,u:0,T:.7};tienila=null}else if(!M.vista(ora.id)){ora.id=tienila.id;sveglia(3)}}else if(tienila&&ora.id!==tienila.nuova)tienila=null;
  const pv=portaViva(ora,Math.min(.1,vero/1000));if(pv&&pv.k<1)sveglia(2);
@@ -326,7 +329,7 @@ async function attraversa(q,verso,fine){if(!st||st.id!==q.a||passa||(volo&&volo.
    const s=q.ap?(d>=dp-.02*A.u?1:.01):(d-dp+.95*A.u)/(1.15*A.u);if(!di){p=c;yaw=y;pit=pi;if(s>0){passa=passa||{q,b:Bs,k:0};passa.k=morb(s);if(s>=1&&M.vista(scenaSt(Bs))){const n=oltre(q);di=true;p=n.p;yaw=n.yaw;st=Bs;passa=null;arriva()}}}
    else{const n=oltre(q,{p:c,yaw:y,pit:pi});p=n.p;yaw=n.yaw;pit=n.pit}
    if(k>=1&&!di){const n=oltre(q);di=true;p=n.p;yaw=n.yaw;st=Bs;passa=null;arriva()}},fine:()=>{const m=vicino(p);p[1]=m.r[1];fine&&fine()}};decidi();sveglia()}
-function arriva(){tienila=null;segna();decidi();for(const q of st.porte)q.vis=false;window.pronto=st.id}
+function arriva(){if(innerHeight<500)B.add('chiusa');tienila=null;segna();decidi();for(const q of st.porte)q.vis=false;window.pronto=st.id}
 // ---- saltare in una stanza (dalla striscia o dall'alto): dissolvenza, senza schermate di attesa
 let turno=0;async function entra(s,q,k=0){const io=++turno;if(st===s&&!q&&!volo&&k===0){posa(0);return}if(!await attendi(s.id,s.nome)||io!==turno)return;
  const v=adesso(),da=st;prec={...v,u:0,T:.6};if(false){const b=(LU.find(l=>l.s===s.id&&l.k===k)||{}).t||s.targa,r0=orb.r,c0=[...orb.c],a0=orb.a,e0=orb.el;prec.muovi=(o,u)=>{const z={c:[...orb.c],r:orb.r,a:orb.a,el:orb.el};orb.c=c0.map((x,i)=>x+(b[i]-x)*u);orb.r=r0+(CFG.r*.18-r0)*u;orb.a=a0;orb.el=e0;const n=occhioOrb();Object.assign(orb,z);o.p=n.p;o.yaw=n.yaw;o.pit=n.pit};orb.auto=false}
