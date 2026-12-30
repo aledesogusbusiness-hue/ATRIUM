@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Visita 3D</title>
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1a1c1f">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..750&display=swap">
+<style>
+:root{color-scheme:dark;--notte:#1a1c1f;--pan:#1e2124e8;--riga:#ffffff1f;--avorio:#f4efe6;--fioco:#b9b3a8;--terra:#e07b57;--terra2:#f09a7a;--ink:#1a0d07;--giu:env(safe-area-inset-bottom,0px);--dock:210px}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:var(--notte);color:var(--avorio);font:15px/1.35 Archivo,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none}
+canvas#tela,body>canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block}
+button,input{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--terra2);outline-offset:3px;border-radius:8px}
+svg{display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* testata */
+#capo{position:fixed;left:18px;top:calc(14px + env(safe-area-inset-top,0px));pointer-events:none;text-shadow:0 1px 14px #0009;transition:opacity .3s}
+.marca{font-size:11.5px;font-weight:700;letter-spacing:.24em;font-stretch:112%;display:flex;align-items:center;gap:6px}
+.marca i{width:6px;height:6px;border-radius:50%;background:var(--terra)}
+#nome{margin:5px 0 0;font-size:27px;line-height:1;font-weight:620;font-stretch:118%;letter-spacing:-.02em}
+#aiuto{margin:22px 0 0;max-width:270px;text-shadow:0 1px 8px #000a;font-size:14px;color:#fff;transition:opacity .5s}
+#destra{position:fixed;right:14px;top:calc(14px + env(safe-area-inset-top,0px));display:flex;gap:8px;transition:opacity .3s}
+.tondo{width:46px;height:46px;border-radius:50%;background:var(--pan);display:grid;place-items:center;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.tondo svg{width:22px;height:22px}claude-share,claude-comment{display:block}claude-comment button{width:100%}.tondo[aria-pressed=true]{background:var(--avorio);color:var(--notte)}
+#menu{position:fixed;right:14px;top:calc(68px + env(safe-area-inset-top,0px));width:252px;padding:6px;border-radius:18px;background:#24272bf5;box-shadow:0 18px 50px #0008;display:grid;z-index:5}
+#menu button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:0 14px;border-radius:12px;text-align:left}
+#menu button:hover{background:#ffffff12}#menu small{color:var(--fioco);font-size:13px}#menu [aria-checked=true] small{color:var(--terra2)}
+
+#leva{position:fixed;left:30px;bottom:240px;width:124px;height:124px;border-radius:50%;background:radial-gradient(circle,#1a1c1f59 0 55%,#1a1c1f8c 100%);box-shadow:inset 0 0 0 1.5px #ffffff59,0 4px 22px #0000004d;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;z-index:4;display:grid;place-items:center;transition:bottom .3s cubic-bezier(.3,.8,.3,1),opacity .25s;cursor:grab}#leva i{width:54px;height:54px;border-radius:50%;background:#f4efe6;box-shadow:0 3px 12px #00000073;transition:transform .16s ease-out;pointer-events:none}#leva.giu i{transition:none;background:#fff}#leva.giu{cursor:grabbing}body.alto #leva,body.video #leva{opacity:0;pointer-events:none}
+@media (max-height:500px) and (orientation:landscape){#leva{width:104px!important;height:104px!important}#leva i{width:46px;height:46px}#capo{left:74px!important;top:calc(16px + env(safe-area-inset-top,0px))!important}#nome{font-size:22px!important;margin-top:5px!important}#aiuto{display:none}}
+#esci{position:fixed;left:14px;top:calc(12px + env(safe-area-inset-top,0px));width:46px;height:46px;border-radius:50%;background:var(--pan);display:grid;place-items:center;z-index:5}#esci svg{width:22px;height:22px;fill:none;stroke:var(--avorio);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}#capo{left:84px!important}#nome{margin-top:8px!important}@media (max-width:819px){#capo{left:18px!important;top:calc(70px + env(safe-area-inset-top,0px))!important}#nome{margin:0!important;max-width:calc(100vw - 36px)!important;font-size:25px!important}#aiuto{margin-top:6px!important;text-shadow:0 1px 8px #000a}}
+/* camminare */
+
+/* plancia */
+#dock{position:fixed;left:0;right:0;bottom:var(--kb,0px);background:var(--pan);backdrop-filter:blur(22px) saturate(130%);-webkit-backdrop-filter:blur(22px) saturate(130%);border-radius:26px 26px 0 0;padding:6px 0 calc(12px + var(--giu));transition:transform .32s cubic-bezier(.3,.8,.3,1)}
+#maniglia{position:absolute;left:50%;top:0;width:80px;height:20px;transform:translateX(-50%);display:grid;place-items:center}#maniglia::before{content:"";width:34px;height:4px;border-radius:2px;background:#ffffff38}
+#schede{display:flex;gap:22px;padding:14px 18px 10px}
+#schede button{position:relative;height:34px;font-size:18px;font-weight:620;font-stretch:110%;letter-spacing:-.01em;color:#8f8b84;transition:color .2s}
+#schede [aria-selected=true]{color:var(--avorio)}#schede [aria-selected=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;border-radius:2px;background:var(--terra)}
+.striscia{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:2px 18px;scroll-padding:18px;overscroll-behavior-x:contain}.striscia::-webkit-scrollbar{display:none}
+.stanza{position:relative;flex:none;width:118px;height:80px;border-radius:16px;overflow:hidden;background:#33373c;text-align:left}
+.stanza i,.tappa i{position:absolute;inset:0;background-size:cover;background-position:center}
+.stanza::after,.tappa::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 38%,#0d0e10d9)}
+.stanza b{position:absolute;left:10px;right:8px;bottom:8px;z-index:1;font-size:13.5px;font-weight:600;line-height:1.1}
+.stanza[aria-current=true]{box-shadow:0 0 0 2.5px var(--terra)}
+.piano{flex:none;align-self:center;writing-mode:vertical-rl;transform:rotate(180deg);font-size:12px;color:var(--fioco);padding:0 1px}
+body.muove #dock{transform:translateY(calc(100% - 60px - var(--giu)))}
+body.chiusa #dock{transform:translateY(calc(100% - 60px - var(--giu)))}
+
+.azioni{display:flex;gap:8px;padding:12px 18px 0}.azioni button{flex:1;height:52px;border-radius:26px;font-weight:640;font-size:16px}.azioni .chiaro{background:#ffffff1a}.azioni .pieno{background:var(--terra);color:var(--ink)}.azioni button:disabled{opacity:.4}
+/* avvisi e attesa */
+#avviso{position:fixed;left:50%;top:calc(84px + env(safe-area-inset-top,0px));transform:translateX(-50%);width:max-content;max-width:min(420px,calc(100% - 36px));margin:0;padding:12px 18px;border-radius:16px;background:#24272bf5;font-size:14.5px;transition:opacity .4s;opacity:0;pointer-events:none;text-align:center}
+#velo{position:fixed;inset:0;background:var(--notte);opacity:0;pointer-events:none;transition:opacity .17s}
+#anello{position:fixed;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:3px solid var(--avorio);opacity:0;pointer-events:none}
+#anello.si{animation:tocco .55s ease-out}@keyframes tocco{from{opacity:1;scale:.4}to{opacity:0;scale:1.5}}
+#attesa{position:fixed;inset:0;z-index:10;display:grid;align-content:end;gap:6px;padding:0 24px calc(48px + var(--giu));background:linear-gradient(#1a1c1f40 20%,#1a1c1fe6 78%),url(m/inizio.jpg) center/cover var(--notte);transition:opacity .7s;pointer-events:none}@media (orientation:portrait){#attesa{background-image:linear-gradient(#1a1c1f40 20%,#1a1c1fe6 78%),url(m/inizio_v.jpg)}}
+#attesa.via{opacity:0}#attesa .marca{font-size:14px;margin-bottom:auto;padding-top:calc(28px + env(safe-area-inset-top,0px));position:absolute;top:0;left:24px}
+#attesa b{font-size:clamp(40px,12vw,84px);line-height:.94;font-weight:660;font-stretch:120%;letter-spacing:-.035em;max-width:9ch}#testo{color:var(--fioco);font-size:16px;margin-top:10px}
+#barra{height:5px;border-radius:3px;background:#ffffff1f;overflow:hidden;margin-top:12px;max-width:420px}#barra i{display:block;height:100%;width:0;background:var(--terra);transition:width .25s}
+@media (min-width:820px){
+ #dock{left:50%;right:auto;bottom:18px;width:min(1060px,calc(100% - 36px));translate:-50% 0;border-radius:28px;padding-bottom:18px}
+ .stanza{width:148px;height:98px}.tappa{width:122px;height:80px}.stile{width:134px}.stile span{height:58px}#nome{font-size:36px}#capo{left:26px;top:22px}#destra{right:22px;top:20px}#menu{right:22px;top:76px}
+ body.muove #dock{transform:none}body.chiusa #dock{transform:translateY(calc(100% - 42px))}
+ #chiedi,#chiediv{max-width:760px}.azioni{max-width:520px}
+ body.modifica #dock,body.video #dock{left:22px;translate:0;width:404px;bottom:22px}
+ #p-modifica .striscia,#p-video .striscia{flex-wrap:wrap;overflow:visible auto;max-height:min(340px,38vh);scrollbar-width:thin}.stile{width:112px}.tappa{width:114px;height:76px}.scelta{flex-wrap:wrap;overflow:visible}.scelta hr{display:none}
+}
+@media (max-height:480px) and (orientation:landscape){#schede{padding:8px 18px 4px}.stanza{height:56px;width:100px}#dock{padding-bottom:8px}#nome{font-size:22px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#copri{position:fixed;inset:0;background:center/cover var(--notte);transition:opacity .45s;opacity:0;pointer-events:none}#filo{position:fixed;left:0;right:0;top:0;height:3px;opacity:0;transition:opacity .4s;pointer-events:none}#filo i{display:block;height:100%;width:0;background:var(--terra);transition:width .25s}
+#nome{max-width:calc(100vw - 196px);font-size:clamp(20px,6.2vw,30px)}#p-giro{padding:0 18px}#dove{margin:0;color:var(--fioco);font-size:14.5px;min-height:1.35em}#p-giro .azioni{padding:12px 0 4px}#aiuto{opacity:0}#targhe{position:fixed;inset:0;pointer-events:none;overflow:hidden}@media (min-width:820px){#targhe button{height:34px!important;padding:0 13px!important;border-radius:17px!important;font-size:14px!important}#piani{bottom:calc(var(--dock) + 34px)!important}}
+#targhe button{position:absolute;left:0;top:0;height:28px;padding:0 9px;border-radius:14px;background:var(--avorio);color:var(--notte);font-size:12px;font-weight:600;white-space:nowrap;pointer-events:auto;will-change:transform;min-height:28px;box-shadow:0 4px 18px #0005}
+#piani{position:fixed;left:50%;bottom:calc(var(--dock) + 14px);transition:bottom .3s;transform:translateX(-50%);display:flex;padding:4px;border-radius:24px;background:var(--pan);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}#piani button{height:40px;padding:0 16px;border-radius:20px;font-weight:560;white-space:nowrap}#piani [aria-pressed=true]{background:var(--avorio);color:var(--notte)}
+#carico{position:fixed;left:50%;top:42%;transform:translate(-50%,-50%);display:grid;grid-template-columns:1fr auto;gap:10px 18px;width:min(300px,76vw);padding:18px 20px;border-radius:18px;background:var(--pan);color:var(--avorio);font-size:16px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:6}#carico.si{opacity:1}#carico b{font-weight:600}#carico span{font-variant-numeric:tabular-nums}#carico>i{grid-column:1/-1;height:4px;border-radius:2px;background:rgba(255,255,255,.18);overflow:hidden}#carico i i{display:block;height:100%;width:0;background:var(--terra);transition:width .15s}#targhe button{transition:opacity .25s;opacity:0}#piani button[hidden]{display:none}#targhe .scura{background:var(--pan);color:var(--avorio);font-weight:540}body.alto #aiuto{opacity:0}body.chiusa #piani{bottom:calc(76px + var(--giu))}#avvia[disabled]{opacity:.5}#nome{max-width:calc(100vw - 246px)}#vr-info{position:fixed;inset:0;z-index:20;display:grid;place-content:center;padding:28px;background:#1a1c1fd9;text-align:center}#vr-info p{max-width:34ch;margin:0 auto 18px;font-size:18px;line-height:1.4}#vr-info button{height:50px;padding:0 28px;border-radius:25px;background:var(--avorio);color:var(--notte);font-weight:640;margin:auto}#qual{padding:10px 8px 8px}#qual b{display:block;padding:0 6px 8px;font-size:14px;font-weight:600}#qual span{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:14px;background:#0003}#menu #qual button{justify-content:center;min-height:44px;padding:0;border-radius:10px;font-size:15px}#menu #qual [aria-pressed=true]{background:var(--avorio);color:var(--notte);font-weight:640}body.alto #capo{color:#23272b;text-shadow:none}#giro-foto{position:fixed;inset:0;background:var(--notte);touch-action:none;opacity:0;pointer-events:none;transition:opacity .35s;z-index:0;cursor:grab}body.alto #aiuto{opacity:0!important}body.alto #dock{transform:translateY(calc(100% - 60px - var(--giu)))}body.alto #giro-foto{opacity:1;pointer-events:auto}#giro-foto canvas{position:absolute;inset:0;width:100%;height:100%}
+#capo,#destra,#dock,#leva,#avviso{z-index:3}#menu{z-index:6}#leva{bottom:calc(var(--dock) + 26px)}@media (min-width:820px){#leva{left:40px;bottom:44px}#dock{width:min(880px,calc(100% - 420px));}}@media (max-height:500px) and (orientation:landscape){#leva{bottom:calc(var(--dock) + 14px)!important}.stanza{height:50px!important}#schede button{font-size:15px!important;height:26px!important}}
+#nome{max-width:calc(100vw - 230px)}</style></head><body>
+<canvas id="tela" aria-label="Vista 3D della casa"></canvas><div id="copri"></div><div id="velo"></div><div id="anello" aria-hidden="true"></div><div id="filo" aria-hidden="true"><i></i></div>
+<a id="esci" href="../" aria-label="Torna alla pagina della casa"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a><header id="capo"><h1 id="nome">Visita 3D</h1><p id="aiuto">Cammina con il joystick. Trascina lo schermo per guardarti intorno.</p></header>
+<div id="targhe"></div><div id="leva" role="application" aria-label="Levetta per camminare"><i></i></div><div id="destra"><button class="tondo" id="b-alto" aria-pressed="false" aria-label="Casa vista da fuori e dall’alto"><svg viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5-9 5.5z"/><path d="m3 14.5 9 5.5 9-5.5"/></svg></button><button class="tondo" id="b-giro" aria-pressed="false" aria-label="Giro guidato"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></button><button class="tondo" id="b-menu" aria-expanded="false" aria-label="Altre opzioni"><svg viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3"/></svg></button></div>
+<div id="menu" role="menu" hidden><button role="menuitem" id="m-schermo">Schermo intero</button><button role="menuitem" id="m-aiuto">Come si usa</button></div>
+<section id="dock" aria-label="Comandi"><button id="maniglia" aria-label="Riduci o apri i comandi"></button>
+<div id="schede" role="tablist" aria-label="Piani"></div><div id="p-visita" role="tabpanel"><div class="striscia" id="stanze"></div></div>
+</section><p id="avviso" role="status"></p><div id="carico" role="status"><b></b><span></span><i><i></i></i></div>
+<div id="attesa" role="status"><b>Visita 3D</b><span id="testo">Carico la casa</span><div id="barra"><i></i></div></div>
+<script src="visita.js?v=1798651455"></script></body></html>
